@@ -10,35 +10,48 @@
 ```
 ### 문제 1  
 #### Main URL: http://localhost:9090/api/v1/  
-![](WebFrameWork2_Homework_3/screenshots/home)
+![](https://raw.githubusercontent.com/SoyeonStella/WebFrameWork2_Homework_3/master/screenshots/home.png)
 
 ### 문제 2  
 #### API method  
 - Create/Add(POST): create new product  
    * POST http://localhost:9090/api/v1/products  
-
+![](https://raw.githubusercontent.com/SoyeonStella/WebFrameWork2_Homework_3/master/screenshots/addproduct.png)
 
 - Retrieve/Get (GET)  
    * Get full list of products: http://localhost: 9090/api/v1/products  
-  
-  
+![](https://raw.githubusercontent.com/SoyeonStella/WebFrameWork2_Homework_3/master/screenshots/allproduct1.png) 
+![](https://raw.githubusercontent.com/SoyeonStella/WebFrameWork2_Homework_3/master/screenshots/allproduct2.png)  
+![](https://raw.githubusercontent.com/SoyeonStella/WebFrameWork2_Homework_3/master/screenshots/allproduct3.png)  
+![](https://raw.githubusercontent.com/SoyeonStella/WebFrameWork2_Homework_3/master/screenshots/allproduct4.png)  ![](https://raw.githubusercontent.com/SoyeonStella/WebFrameWork2_Homework_3/master/screenshots/allproduct5.png)  
+
    * Get details of products with id=N: http://localhost:8080/api/v1/products/{id}  
+![](https://raw.githubusercontent.com/SoyeonStella/WebFrameWork2_Homework_3/master/screenshots/productbyid3.png)  
   
   
    * Fetch all products of a category: http://localhost:9090/api/v1/products/category/{category}  
+![](https://raw.githubusercontent.com/SoyeonStella/WebFrameWork2_Homework_3/master/screenshots/productbycategorybag.png)  
   
    
 - Update (PUT): modify values of product with id=N  
    * PUT http://localhost: 9090/api/v1/products/{id}  
+![](https://raw.githubusercontent.com/SoyeonStella/WebFrameWork2_Homework_3/master/screenshots/updateproduct3.png)  
   
   
 - Delete (DELETE): delete product with id=N  
    * DELETE http://localhost:9090/api/v1/products/{id}  
+![](https://raw.githubusercontent.com/SoyeonStella/WebFrameWork2_Homework_3/master/screenshots/deleteproduct11.png)  
   
   
   
 ### 문제 3  
 #### Spring Boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보를 캡쳐해서 보여라.  
-  
+![](https://raw.githubusercontent.com/SoyeonStella/WebFrameWork2_Homework_3/master/screenshots/mapping1.png)  
+![](https://raw.githubusercontent.com/SoyeonStella/WebFrameWork2_Homework_3/master/screenshots/mapping2.png)  
+![](https://raw.githubusercontent.com/SoyeonStella/WebFrameWork2_Homework_3/master/screenshots/mapping3.png)  
+![](https://raw.githubusercontent.com/SoyeonStella/WebFrameWork2_Homework_3/master/screenshots/mapping4.png)  
+![](https://raw.githubusercontent.com/SoyeonStella/WebFrameWork2_Homework_3/master/screenshots/mapping5.png)  
+
+
   
   
